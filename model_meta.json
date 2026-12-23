@@ -1,0 +1,49 @@
+{
+  "model_name": "Logistic Regression",
+  "test_accuracy": 0.7311764705882353,
+  "sklearn_version": "1.6.1",
+  "features": [
+    "age",
+    "gender",
+    "occupation_type",
+    "chronotype",
+    "bedtime_phone_minutes",
+    "primary_bedtime_app",
+    "screen_brightness_pct",
+    "blue_light_filter_active",
+    "caffeine_post_5pm_mg",
+    "physical_activity_min"
+  ],
+  "classes": [
+    "Mild Deficit",
+    "Moderate Debt",
+    "Optimal Recovery",
+    "Severe Sleep Debt"
+  ],
+  "ranges": {
+    "age": {
+      "min": 18.0,
+      "max": 65.0
+    },
+    "bedtime_phone_minutes": {
+      "min": 1.0,
+      "max": 180.0
+    },
+    "screen_brightness_pct": {
+      "min": 10.0,
+      "max": 100.0
+    },
+    "blue_light_filter_active": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "caffeine_post_5pm_mg": {
+      "min": 0.0,
+      "max": 250.0
+    },
+    "physical_activity_min": {
+      "min": 0.0,
+      "max": 112.0
+    }
+  }
+}
